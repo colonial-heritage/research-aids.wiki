@@ -1,0 +1,2 @@
+_This repository and the intellectual work (aka data) it contains are published under a CC-BY-SA license ([more information in the deed](../blob/main/LICENSE)).  
+In brief, this means that you are allowed to freely use and adapt its contents in your own work as long as you attribute the original authors appropriately and share it as part of the Creative Commons as well._  
