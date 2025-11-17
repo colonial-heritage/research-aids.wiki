@@ -12,14 +12,28 @@ The listings can be amended to the prefered order, there are is no standard rule
 
 ### [Level 1](../blob/main/published/niveau1)
 
-The research aids on level 1 consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](../blob/main/published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](../blob/main/yaml_templates/Level1_template.yml).
+The research aids on [level 1](../blob/main/published/niveau1) consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](../blob/main/published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](../../blob/main/yaml_templates/Level1_template.yml).
 
 ### [Level 2](../blob/main/published/niveau2)
 
-The second tier of the hierarchy is made up of descriptions of broad topics, major actors and concepts in the colonial context, such as the Dutch colonial army. Guides on this level will be a main point of entry into the Datahub and provide context. There will be several dozens of such guides and they are thus treated as data, an example translation into YAML can be found in [Leger_en_Marine.yaml](./niveau2/Leger_en_Marine.yaml).
+The second tier of the hierarchy, [level 2](../blob/main/published/niveau2), is made up of two main strands: themes/categories and regions. At the same time they act as an umbrella for level 3 research aids that go in detail into specific topics.  
+
+Current themes/categories covered by level 2 research aids are:
+* [Army and navy personnel in colonised territories](../blob/main/published/niveau2/English/MilitaryAndNavy_20240417.yml)
+* [Civil servants in colonised territories](../blob/main/published/niveau2/English/CivilServants_20240316.yml)
+* [Museums and collections](../blob/main/published/niveau2/English/Museum_20250113.yml)
+* [Scientific research in colonised territories](../blob/main/published/niveau2/English/Science_20240821.yml)
+* [The trade in objects from a colonial context](../blob/main/published/niveau2/English/Trade_20240316.yml)
+
+Current regions/countries covered by level 2 research aids are:
+* [Aruba, Bonaire and Curaçao](../blob/main/published/niveau2/English/ArubaBonaireCuracao_20250619.yml)
+* [Ghana](../blob/main/published/niveau2/English/Ghana_20250901.yml)
+* [Saba, Sint Eustatius and Sint Maarten](../blob/main/published/niveau2/English/SabaStEustatiusStMaarten_202501619.yml)
+
+For a detailed description of the structure and contents of a level 2 research aid, see the [level 2 template](../../blob/main/yaml_templates/Level2_template.yml).
 
 ### [Level 3](../blob/main/published/niveau3)
 
-Finally, on the third level, there is additional information about specific entities, actors and concepts related to and active in the colonial context. These guides are data already from their origin, as there can be arbitrarily many, and they should be treated as such, i.e. live next to/in the data in the Datahub. An example of the Kunsthandel van Lier guide translated into YAML is [Kunsthandel_van_Lier.yam;l](./niveau3Kunsthandel_van_Lier.yaml).
+Finally, [level 3](../blob/main/published/niveau3) research aids contain additional information about specific entities, actors and concepts related to the collection of objects in a colonial context. They fit to the categories created by level 2 research aids. For a detailed description of the structure and contents of a level 3 research aid, see the [level 3 template](../../blob/main/yaml_templates/Level3_template.yml).
 
 ### [Overview of the currently published Digital Research Aids](../blob/main/directory_tree.md)
