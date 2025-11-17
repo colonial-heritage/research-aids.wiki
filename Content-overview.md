@@ -1,4 +1,4 @@
-### [Level 0](./published/niveau0)
+### [Level 0](././published/niveau0)
 
 The Level 0, or Toplevel research aid acts as dataprovider for the [landing page](https://app.colonialcollections.nl/en) and is therefore different then research aids on level 1, 2 and 3. The content of the Level 0 yaml-file relates to the frontend as follows:
 
@@ -10,7 +10,7 @@ The Level 0, or Toplevel research aid acts as dataprovider for the [landing page
 
 The listings can be amended to the prefered order, there are is no standard rule. When no specific order is preferred, stick to an alphabetical order. 
 
-### [Level 1](../../published/niveau1)
+### [Level 1](./published/niveau1)
 
 The research aids on level 1 consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](./published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](./yaml templates/Level1_template.yml).
 
