@@ -1,6 +1,6 @@
 This [directory tree](../blob/main/directory_tree.md) gives an overview of all the research aids that are currently published
 
-### [Level 0](../blob/main/published/niveau0)
+### Level 0
 
 The Level 0, or Toplevel research aid acts as dataprovider for the [landing page](https://app.colonialcollections.nl/en) and is therefore different then research aids on level 1, 2 and 3. The content of the Level 0 yaml-file relates to the frontend as follows:
 
@@ -12,11 +12,11 @@ The Level 0, or Toplevel research aid acts as dataprovider for the [landing page
 
 The listings can be amended to the prefered order, there are is no standard rule. When no specific order is preferred, stick to an alphabetical order. 
 
-### [Level 1](../blob/main/published/niveau1)
+### Level 1
 
 The research aids on [level 1](../blob/main/published/niveau1) consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](../blob/main/published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](../../blob/main/yaml_templates/Level1_template.yml).
 
-### [Level 2](../blob/main/published/niveau2)
+### Level 2
 
 The second tier of the hierarchy, [level 2](../blob/main/published/niveau2), is made up of two main strands: themes/categories and regions. At the same time they act as an umbrella for level 3 research aids that go in detail into specific topics.  
 
@@ -34,6 +34,6 @@ Current regions/countries covered by level 2 research aids are:
 
 For a detailed description of the structure and contents of a level 2 research aid, see the [level 2 template](../../blob/main/yaml_templates/Level2_template.yml).
 
-### [Level 3](../blob/main/published/niveau3)
+### Level 3
 
 Finally, [level 3](../blob/main/published/niveau3) research aids contain additional information about specific entities, actors and concepts related to the collection of objects in a colonial context. They fit to the categories created by level 2 research aids. For a detailed description of the structure and contents of a level 3 research aid, see the [level 3 template](../../blob/main/yaml_templates/Level3_template.yml).
