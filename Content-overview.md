@@ -1,3 +1,5 @@
+This [directory tree](../blob/main/directory_tree.md) gives an overview of all the research aids that are currently published
+
 ### [Level 0](../blob/main/published/niveau0)
 
 The Level 0, or Toplevel research aid acts as dataprovider for the [landing page](https://app.colonialcollections.nl/en) and is therefore different then research aids on level 1, 2 and 3. The content of the Level 0 yaml-file relates to the frontend as follows:
@@ -35,5 +37,3 @@ For a detailed description of the structure and contents of a level 2 research a
 ### [Level 3](../blob/main/published/niveau3)
 
 Finally, [level 3](../blob/main/published/niveau3) research aids contain additional information about specific entities, actors and concepts related to the collection of objects in a colonial context. They fit to the categories created by level 2 research aids. For a detailed description of the structure and contents of a level 3 research aid, see the [level 3 template](../../blob/main/yaml_templates/Level3_template.yml).
-
-### [Overview of the currently published Digital Research Aids](../blob/main/directory_tree.md)
