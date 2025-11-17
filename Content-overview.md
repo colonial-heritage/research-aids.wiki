@@ -12,7 +12,7 @@ The listings can be amended to the prefered order, there are is no standard rule
 
 ### [Level 1](../blob/main/published/niveau1)
 
-The research aids on level 1 consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](../blob/main/published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](../blob/main/yaml templates/Level1_template.yml).
+The research aids on level 1 consist of general texts about writing provenance reports, the landscape of heritage institutions and other introductory materials. Due to their general nature, there are only few such documents and they contain mainly text. Although the yaml files of level 1 research aids follow a certain structure, this is less strict than for research aids on level 2 and 3. See for an example the research aid of [Doing research](../blob/main/published/niveau1/Dutch/DoingResearch_20240425.yml) or the [level 1 template](../blob/main/yaml_templates/Level1_template.yml).
 
 ### [Level 2](../blob/main/published/niveau2)
 
