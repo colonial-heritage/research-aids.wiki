@@ -1,4 +1,4 @@
-### [Level 0](../published/niveau0/English/TopLevel_20240606.yml)
+### [Level 0](../blob/main/published/niveau0/English/TopLevel_20240606.yml)
 
 The Level 0, or Toplevel research aid acts as dataprovider for the [landing page](https://app.colonialcollections.nl/en) and is therefore different then research aids on level 1, 2 and 3. The content of the Level 0 yaml-file relates to the frontend as follows:
 
