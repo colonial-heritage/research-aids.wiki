@@ -26,7 +26,7 @@ Otherwise the pipeline will not function correctly resulting in the RA not being
     - `Activity:` (What kind of entity is it (Museum, researcher, scientific institute), provide a keyword with a relevant thesaurus entity (preferable from [AAT](https://www.getty.edu/research/tools/vocabularies/aat/)). 
     - `Type of objects:` (What kind of objects does the entity hold (ethnographic objects, natural history objects), provide a keyword with a relevant thesaurus entity (preferable from [AAT](https://www.getty.edu/research/tools/vocabularies/aat/)).
     - `Geographical:` (From what regions does the collection of the entity derive (Indonesia, Suriname, South America), provide a keyword with a relevant [GeoNames](https://www.geonames.org/) entity (which should be in the form of `https://sws.geonames.org/your-preferred-entity/).
-  - `Period of activity`: provide the day when the entity came into existence and possibly came to an end. When there is no end date, use `Year of end: []`.
+  - `Period of activity`: provide the day when the entity came into existence and possibly came to an end. When there is no end date - meaning that the entity is still active, use `Year of end: []`.
   - `Collections:`: here you can provide relevant information regarding the collection held by the topical entity of the research aid in the given format. However, this data field is currently _not_ used.
 - The `Main-text:` section is where you provide the text of the research aid. This is done through MarkDown, see this [cheat sheet](https://www.markdownguide.org/cheat-sheet/) for more information about writing in MarkDown. To see a preview of your MarkDown text, you can use this [previewer](https://markdownlivepreview.com/). In general the lay out is as follows:  
 
