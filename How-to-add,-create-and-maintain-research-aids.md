@@ -8,9 +8,11 @@ After having added a new yaml file it is time to fill the file with the needed c
 
 Filling in a yaml template is quite self-explanatory. However, there are a few details that need to be taken into consideration. 
 
+- Editing the files can be done through the GitHub, but easier is via Visual Studio Code or Notepad++, which can be linked to the Github.
 - Information should always be filled in within double quotation marks ("..."). For example: `Title: "Koninklijk Bataviaasch Genootschap van Kunsten en Wetenschappen"`. Only in the `Main-text:` section the double quotation marks are not needed.
 - When filling in research aids in the `RelatedAides` section, stick to the given format. For example:
 
 `  - "Civil servants in colonised territories":`  
 `      link: "niveau2/English/CivilServants_20240316.yml"`  
 `      rel_type: "see also"`
+- The `Main-text:`
