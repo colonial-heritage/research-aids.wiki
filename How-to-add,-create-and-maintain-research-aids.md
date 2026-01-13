@@ -14,9 +14,9 @@ Filling in a yaml template is quite self-explanatory. However, there are a few d
 - The `Abstract:` serves as a short, overviewing introduction to the research aid of around 50 words. It should provide users at a glance if the RA is relevant for their research or not.  
 - You should stick to the given format when filling in the `RelatedAides` section. For example:
 
-`  - "Civil servants in colonised territories":`  
-`      link: "niveau2/English/CivilServants_20240316.yml"`  
-`      rel_type: "see also"`  
+    `- "Civil servants in colonised territories":`  
+    `    link: "niveau2/English/CivilServants_20240316.yml"`  
+    `    rel_type: "see also"`  
 
 Otherwise the pipeline will not function correctly resulting in the RA not being uploaded to the frontend.
 - The `Relevant data:` section serves to provide - surprise, surprise - relevant data regarding the topic of the research aid. Note that content in most sections needs to be provided as a _[list](https://docs.ansible.com/projects/ansible/latest/reference_appendices/YAMLSyntax.html#yaml-basics)_ instead of a _string_. As for the rest:
@@ -30,12 +30,43 @@ Otherwise the pipeline will not function correctly resulting in the RA not being
   - `Collections:`: here you can provide relevant information regarding the collection held by the topical entity of the research aid in the given format. However, this data field is currently _not_ used.
 - The `Main-text:` section is where you provide the text of the research aid. This is done through MarkDown, see this [cheat sheet](https://www.markdownguide.org/cheat-sheet/) for more information about writing in MarkDown. To see a preview of your MarkDown text, you can use this [previewer](https://markdownlivepreview.com/). In general the lay out is as follows:  
 
-`Main-text:`  
-`  content: |`  
-`    ### History of the topic of the research aid`  
-`    [A text of about 100-500 words about the history of the research aid topic]`  
+    `Main-text:`  
+    `  content: |`  
+    `    ### History of the topic of the research aid`  
+    `    [A text of about 100-500 words about the history of the research aid topic]`  
+      
+    `    [Image]`  
+      
+    `    ### Provenance research`  
+    `    [A text of about 100-500 words with relevant information to conduct provenance research into the topic of the research aid]`  
+    `  content-type: text/markdown`
+- The `Sources:` section is divided into `Primary sources:` (Archival materials) and `Secondary sources:` (Books, articles, websites, etc.). Relevant content should be provided in the given format:  
+     
+    `- Type of source: "Publicatie"`   
+    Indicate what kind of source it is.  
+        
+    `  Name: "Verhandelingen van het Bataviaasch Genootschap der Kunsten en Wetenschappen"`  
+    Give the name of the source. For archives, stick to the notation recommended by the archive and for literature use Chicago end note notation.  
+        
+    `  Link:`  
+    `    - URL: "https://www.biodiversitylibrary.org/bibliography/7371"`  
+    Provide a (permanent) URL to the source. For literature, this can also be a link to [WorldCat](https://search.worldcat.org/).  
+     
+    `  Description and remarks: "Het tijdschrift dat vanaf 1779 door het Bataviaasch Genootschap werd gepubliceerd. Op de website van de Biodiversity Heritage Library zijn veel edities terug te vinden."`  
+    Give a short description of the source.  
+- `editing_metadata:` section serves as a logbook. Every time major changes are maid to the research aid (new text, translation, review, etc.) this should be logged through the given format:  
+    `- date: (mandatory (yyyy-mm-dd))`  
+    `  applies_to: (optional, indicate what part has been affected by the adjustment)`  
+    `  author: (mandatory, indicate who made the adjustment)`  
+    `  role: (mandatory, indicate what the role of the author is (author, reviewer, translator))`  
+    `  editing_notes: (optional, indicate what the adjustments entailed)`  
   
-`    [Image]`  
+#### How do I maintain a research aid?  
   
-`    ### Provenance research`  
-`    [A text of about 100-500 words with relevant information to conduct provenance research into the topic of the research aid]`
+Similar to filling in a research aid template, maintaining existing research aids also is quite self-explanatory. These are some things to consider when making adjustments to existing research aids:  
+- If you make an adjustment to a Dutch research aid, make sure to also make that adjustment to the English version (and vice versa).  
+- If you make major adjustments (removing large pieces of text, new translation, etc.), make sure to log these in the `editing_metadata:` section. 
+  
+  
+  
+ 
